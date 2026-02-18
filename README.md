@@ -24,7 +24,7 @@
 ```typescript
 const sahil = {
     location: "Bengaluru, India 🇮🇳",
-    company: "HyperBrain Labs",
+    company: "Blend",
     role: "Full-Stack Developer",
     code: ["JavaScript", "TypeScript", "Python", "HTML/CSS"],
     askMeAbout: ["web dev", "tech", "problem solving", "system design"],
