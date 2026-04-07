@@ -198,7 +198,7 @@ const sahil = {
 
 ```diff
 + 🎯 Active problem solver on LeetCode
-+ 💼 Working with HyperBrain Labs on innovative projects
++ 💼 Working with Blend on innovative projects
 + 🌱 Currently exploring advanced system design & microservices
 + 👨‍💻 Building real-world applications solving actual problems
 + 🤝 Open to collaborations on interesting projects
